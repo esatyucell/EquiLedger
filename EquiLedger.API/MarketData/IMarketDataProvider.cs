@@ -1,10 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace EquiLedger.API.MarketData;
 
-namespace EquiLedger.API.MarketData
+public interface IMarketDataProvider
 {
-    internal interface IMarketDataProvider
-    {
-    }
+    Task<StockQuote?> GetQuoteAsync(string symbol, CancellationToken ct = default);
 }

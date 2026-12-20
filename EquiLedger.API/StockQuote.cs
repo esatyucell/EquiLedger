@@ -4,7 +4,7 @@ using System.Text;
 
 namespace EquiLedger.API
 {
-    internal class StockQuote
+    public class StockQuote
     {
     }
 }

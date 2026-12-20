@@ -1,1 +1,3 @@
-<Solution />
+<Solution>
+  <Project Path="EquiLedger.API/EquiLedger.API.csproj" />
+</Solution>
