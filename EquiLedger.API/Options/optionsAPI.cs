@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace EquiLedger.API.Options;
 
-namespace EquiLedger.API.Options
+public sealed class optionsAPI
 {
-    internal class optionsAPI
-    {
-    }
+    public const string SectionName = "AlphaVantage";
+
+    public string BaseUrl { get; set; } = "https://www.alphavantage.co/";
+    public string ApiKey { get; set; } = string.Empty;
 }

@@ -4,7 +4,16 @@ using System.Text;
 
 namespace EquiLedger.API
 {
-    public class StockQuote
-    {
-    }
+    public sealed record StockQuote(
+     string Symbol,
+     decimal Open,
+     decimal High,
+     decimal Low,
+     decimal Price,
+     long Volume,
+     DateOnly LatestTradingDay,
+     decimal PreviousClose,
+     decimal Change,
+     decimal ChangePercent,
+     DateTimeOffset FetchedAtUtc);
 }
