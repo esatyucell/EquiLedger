@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace EquiLedger.API
+namespace EquiLedger.API.MarketData
 {
     public sealed record StockQuote(
      string Symbol,
